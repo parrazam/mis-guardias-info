@@ -1,0 +1,15 @@
+# Web de Mis Guardias
+
+Página de presentación y política de privacidad de la app Mis Guardias para Android.
+
+- `index.html`: presentación.
+- `privacy.html`: política de privacidad. Es la dirección que piden Google Play y los ajustes de la app: no la muevas.
+- `styles.css`, `fonts/` e `img/`: diseño, tipografías (licencia OFL) y capturas con datos inventados.
+
+HTML y CSS sin dependencias. Para verla en local:
+
+```bash
+python3 -m http.server 8000
+```
+
+Se publica con GitHub Pages desde la rama `main`, carpeta raíz.

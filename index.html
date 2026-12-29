@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mis Guardias: tus guardias, bajo control</title>
+  <meta name="description" content="App para Android que cronometra tus intervenciones de guardia, calcula lo que vas a cobrar y te ayuda a registrar la semana." />
+  <meta name="theme-color" content="#121214" />
+  <meta property="og:title" content="Mis Guardias" />
+  <meta property="og:description" content="Tus guardias, bajo control. App para Android." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://parrazam.github.io/mis-guardias-info/" />
+  <meta property="og:image" content="https://parrazam.github.io/mis-guardias-info/img/portada.png" />
+  <link rel="icon" href="img/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="img/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="./"><img src="img/favicon.png" width="36" height="36" alt="" />Mis Guardias</a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#que-hace">Qué hace</a>
+        <a href="privacy.html">Privacidad</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <div class="hero__copy">
+        <h1>Tus guardias, <span>bajo control</span></h1>
+        <p>Suena el teléfono, pulsas un botón y sigues con lo tuyo. Mis Guardias cronometra cada intervención, calcula lo que vas a cobrar y te deja la semana lista para registrar.</p>
+        <div class="actions">
+          <!-- Al publicar en Google Play, cambiar por:
+               <a class="pill" href="https://play.google.com/store/apps/details?id=com.parra.misguardias">Descargar en Google Play</a> -->
+          <strong>Próximamente en Google Play</strong>
+          <a href="#que-hace">Ver qué hace</a>
+        </div>
+      </div>
+      <div class="phone"><img src="img/en-curso.webp" width="720" height="1440" alt="Intervención en curso: el cronómetro marca 0:33:07 y debajo están los botones para ajustar el tiempo y terminar." /></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap week">
+      <h2>Una semana, de un vistazo</h2>
+      <p class="lead">Cada columna es un día, de la medianoche de arriba a la de abajo. Las marcas doradas son las veces que te han llamado.</p>
+      <div class="lanes" role="img" aria-label="Ejemplo de una semana con tres intervenciones: martes de madrugada, miércoles por la noche y sábado a mediodía.">
+          <span class="lane"><b>L</b><i style="--from:50%"></i></span>
+          <span class="lane"><b>M</b><i style="--at:13.3%;--long:10%"></i></span>
+          <span class="lane"><b>X</b><i style="--at:88%;--long:10%"></i></span>
+          <span class="lane"><b>J</b><i></i></span>
+          <span class="lane"><b>V</b><i></i></span>
+          <span class="lane"><b>S</b><i style="--at:48%;--long:12%"></i></span>
+          <span class="lane"><b>D</b><i></i></span>
+          <span class="lane"><b>L</b><i style="--to:50%"></i></span>
+      </div>
+      <ul class="lanes__notes">
+        <li><b>De lunes a lunes</b>La guardia empieza y acaba a la hora del cambio, que eliges tú.</li>
+        <li><b>También de madrugada</b>Una llamada antes del cambio del lunes cuenta en la guardia que termina.</li>
+        <li><b>Con planificadas</b>Los trabajos programados van aparte, estés o no de guardia.</li>
+      </ul>
+    </section>
+
+    <div class="wrap" id="que-hace">
+      <section class="row">
+        <div class="row__text">
+          <h2>Empieza sin abrir la app</h2>
+          <p class="lead">A las cuatro de la mañana no quieres buscar menús.</p>
+          <ul>
+            <li>Widget pequeño, cuadrado o alargado, con el cronómetro a la vista.</li>
+            <li>Botón en los ajustes rápidos del móvil.</li>
+            <li>Terminar desde la propia notificación.</li>
+            <li>¿Se te olvidó pulsar? Ajusta la hora o apunta la intervención después.</li>
+          </ul>
+        </div>
+        <div class="phone"><img loading="lazy" src="img/widgets.webp" width="720" height="1440" alt="Los widgets de la app en sus tres formas, en reposo y con una intervención en curso." /></div>
+      </section>
+
+      <section class="row row--flip">
+        <div class="row__text">
+          <h2>Sabe cuánto vas a cobrar</h2>
+          <p class="lead">Pon tus tarifas y la app hace las cuentas de cada semana.</p>
+          <ul>
+            <li>Disponibilidad, franjas según las horas y suplemento por festivo.</li>
+            <li>Desglose completo, para comprobarlo con la nómina.</li>
+            <li>Si cambian las tarifas, las semanas anteriores conservan su importe.</li>
+          </ul>
+        </div>
+        <div class="phone"><img loading="lazy" src="img/semana.webp" width="720" height="1440" alt="Detalle de una semana con el importe estimado, su desglose y la lista de intervenciones." /></div>
+      </section>
+
+      <section class="row">
+        <div class="row__text">
+          <h2>Mira atrás cuando lo necesites</h2>
+          <p class="lead">Todo el historial, por semanas y por meses.</p>
+          <ul>
+            <li>Cuánto has cobrado cada mes y cuánto dura una intervención media.</li>
+            <li>A qué horas y qué días te llaman más.</li>
+            <li>Contadores del mes para pegar en tu hoja de cálculo.</li>
+          </ul>
+        </div>
+        <div class="phone"><img loading="lazy" src="img/estadisticas.webp" width="720" height="1440" alt="Estadísticas de los últimos doce meses: importe estimado, guardias, intervenciones y tiempo total." /></div>
+      </section>
+    </div>
+
+    <section class="wrap more">
+      <h2>Y además</h2>
+      <dl>
+        <div><dt>Festivos de tu municipio</dt><dd>Los nacionales ya vienen incluidos. Los autonómicos y locales se descargan de festivos.io al elegir tu municipio.</dd></div>
+        <div><dt>Aviso de los lunes</dt><dd>Te recuerda registrar la guardia de la semana anterior, si aún no lo has hecho.</dd></div>
+        <div><dt>Copia de seguridad</dt><dd>Guarda todo en un fichero y restáuralo cuando quieras. También puedes exportar el historial a CSV.</dd></div>
+        <div><dt>Claro u oscuro</dt><dd>Elige el tema o deja que siga al del móvil.</dd></div>
+      </dl>
+    </section>
+
+    <section class="privacy">
+      <div class="wrap">
+        <h2>Tus guardias son cosa tuya</h2>
+        <div>
+          <p>Sin cuenta, sin anuncios y sin estadísticas de uso. Lo que apuntas se guarda en tu móvil y yo no lo recibo.</p>
+          <p>La app solo usa internet para descargar los festivos, y solo cuando tú se lo pides.</p>
+          <p><a href="privacy.html">Leer la política de privacidad</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Víctor Parra</span>
+      <nav aria-label="Pie">
+        <a href="privacy.html">Política de privacidad</a>
+        <a href="mailto:contacto@parravidales.es">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
