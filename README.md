@@ -12,4 +12,4 @@ HTML y CSS sin dependencias. Para verla en local:
 python3 -m http.server 8000
 ```
 
-Se publica con GitHub Pages desde la rama `main`, carpeta raíz.
+Se publica en https://mis-guardias.cuzo.dev/ con GitHub Pages, desde la rama `main`, carpeta raíz.
