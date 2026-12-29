@@ -13,3 +13,5 @@ python3 -m http.server 8000
 ```
 
 Se publica en https://mis-guardias.cuzo.dev/ con GitHub Pages, desde la rama `main`, carpeta raíz.
+
+El dominio pasa por Cloudflare, que oculta los correos: los comentarios `email_off` del HTML lo evitan. No los quites, porque el contacto tiene que leerse sin JavaScript.
